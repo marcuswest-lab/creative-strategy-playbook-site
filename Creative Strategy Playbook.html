@@ -4740,8 +4740,29 @@ section{background:#fff;border:1px solid var(--line);border-radius:12px;padding:
 <h2 id="incrementality-win-rate-and-ascension-rate-is-more-volume-the-answer">Win rate and ascension rate: is more volume the answer?</h2>
 <ul>
 <li><strong>Win rate:</strong> the share of ads launched that month that reach your first spend tier.</li>
-<li><strong>Ascension rate:</strong> how many of them climb to each higher tier. His tiers: $5K → $15K → $25K → $50K → $75K → $100K → $150K.</li>
+<li><strong>Ascension rate:</strong> how many of them climb to each higher tier. His tiers: $5K → $15K → $25K → $50K → $75K → $100K → $150K. Use <strong>all ads launched</strong> as the base at every tier.</li>
+<li><strong>Average winner size (our addition):</strong> total spend on winners ÷ number of winners. Show the median beside it, because one giant winner pulls the average up.</li>
 </ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Number</th>
+<th>Question it answers</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Win rate</td>
+<td>How often do we win?</td>
+</tr>
+<tr>
+<td>Ascension rate</td>
+<td>How far do our ads climb?</td>
+</tr>
+<tr>
+<td>Average winner size</td>
+<td>How big is a typical win?</td>
+</tr>
+</tbody></table></div>
 <p>A month with fewer $5K winners and more $100K winners is the better month. Lots of ads that reach $5K and die at $6K changed nothing.</p>
 <h3 id="incrementality-when-ads-stall-at-a-low-tier-check-in-this-order">When ads stall at a low tier, check in this order</h3>
 <p>Read ascension rate by strategist, format and angle. If ads reach $5K or $15K and stop, he says it&#39;s one of two things:</p>
@@ -4917,16 +4938,51 @@ section{background:#fff;border:1px solid var(--line);border-radius:12px;padding:
 </tr>
 </tbody></table></div>
 <p>End it with three lines: what&#39;s too concentrated, what&#39;s missing, and the one or two bets to make. Aim to fill the <strong>best</strong> empty boxes, not all of them.</p>
-<h2 id="incrementality-three-questions-denis-leaves-open">Three questions Denis leaves open</h2>
+<h2 id="incrementality-four-questions-denis-leaves-open">Four questions Denis leaves open</h2>
 <p>Our answers, not his.</p>
 <h3 id="incrementality-1-how-much-does-incrementality-count-against-efficiency">1. How much does incrementality count against efficiency?</h3>
 <p>Use efficiency as the gate and new visitor % to choose between the ads that pass.</p>
 <ul>
-<li><strong>Whole account on target:</strong> accept an ad up to 10–20% worse than target if 60% or more of its visitors are new. That range is his.</li>
+<li><strong>Whole account on target:</strong> accept an ad up to 10–20% worse than target if 60% or more of its visitors are new. That range is his rule of thumb. Work out your own limit below.</li>
 <li><strong>Whole account off target:</strong> fix efficiency first. You can&#39;t fund a bet with money you aren&#39;t making.</li>
 <li><strong>Paid per sale:</strong> cost per sale decides what stays on. New visitor % decides what you make more of.</li>
 </ul>
-<h3 id="incrementality-2-how-do-you-estimate-the-spend-a-bet-could-get">2. How do you estimate the spend a bet could get?</h3>
+<p><strong>Your real limit is the slack in the account:</strong></p>
+<p><strong>Most a top-of-funnel sale can cost</strong> = (target − other ads&#39; share of sales × their cost per sale) ÷ top of funnel&#39;s share of sales</p>
+<p>Example with a $100 target, half the sales coming from other ads at $86: (100 − 0.5 × 86) ÷ 0.5 = <strong>$114</strong>, or 14% over. If the other ads are only hitting target, the limit is 0%.</p>
+<p>Start at 10%, or at the formula&#39;s number if it&#39;s lower. Raise top-of-funnel spend and watch the whole account for two to four weeks. If its cost per sale holds, go up. If you&#39;re paid per sale, never go past the payout.</p>
+<h3 id="incrementality-2-should-each-funnel-stage-have-its-own-win-rate">2. Should each funnel stage have its own win rate?</h3>
+<p>Yes, because each stage has a different job:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Its job</th>
+<th>What counts as a win</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Top</strong> (60%+ new)</td>
+<td>Bring in new people</td>
+<td>Inside the limit above, and it keeps spending as budget rises</td>
+</tr>
+<tr>
+<td><strong>Middle</strong> (40–60%)</td>
+<td>Turn interest into sales</td>
+<td>Hits target</td>
+</tr>
+<tr>
+<td><strong>Bottom</strong> (under 40%)</td>
+<td>Close warm people cheaply</td>
+<td>Beats target; expect lower spend, because the audience is small</td>
+</tr>
+</tbody></table></div>
+<p>The real stage is only known after an ad runs, so give each ad two tags: <strong>planned stage</strong> at launch, and <strong>actual stage</strong> once it has about 100 visitors.</p>
+<ul>
+<li><strong>Win rate by planned stage:</strong> winners ÷ every ad launched for that stage, including ones that died early. A winner lands in its planned stage and clears that stage&#39;s bar.</li>
+<li><strong>Landing rate:</strong> of the ads with enough visitors to read, how many landed where you planned?</li>
+</ul>
+<h3 id="incrementality-3-how-do-you-estimate-the-spend-a-bet-could-get">3. How do you estimate the spend a bet could get?</h3>
 <p>He shows estimates but says the numbers are made up, and gives no formula. Use your own history:</p>
 <p><strong>Spend per ad launched</strong> = total spend on that type ÷ every ad of that type launched, losers included.
 <strong>New-people spend per ad</strong> = that number × new visitor %.</p>
@@ -4978,7 +5034,7 @@ section{background:#fff;border:1px solid var(--line);border-radius:12px;padding:
 </tr>
 </tbody></table></div>
 <p>The two best ROAS formats are the two weakest bets. For a format you&#39;ve never run, there&#39;s no history, so don&#39;t invent a number. Treat it as a paid question with a fixed budget.</p>
-<h3 id="incrementality-3-how-do-you-set-up-the-ad-account">3. How do you set up the ad account?</h3>
+<h3 id="incrementality-4-how-do-you-set-up-the-ad-account">4. How do you set up the ad account?</h3>
 <p>His weekly plan says only &quot;ABO test.&quot; Our starting point for accounts with enough budget:</p>
 <ul>
 <li><strong>Testing: ABO.</strong> One ad set per concept, with its hooks inside, and equal budgets. Every concept gets a fair read instead of the platform picking a favorite on day one.</li>
@@ -5002,7 +5058,7 @@ section{background:#fff;border:1px solid var(--line);border-radius:12px;padding:
 <li><input disabled="" type="checkbox"> Every active ad is tagged: structure, angle, visual format, segment, creator</li>
 <li><input disabled="" type="checkbox"> Spend, efficiency and new visitor % are read by tag</li>
 <li><input disabled="" type="checkbox"> Share of spend in the 60%+ band is checked weekly</li>
-<li><input disabled="" type="checkbox"> Win rate and ascension rate are checked monthly, before adding volume</li>
+<li><input disabled="" type="checkbox"> Win rate, ascension rate and average winner size are checked monthly, before adding volume</li>
 <li><input disabled="" type="checkbox"> The bet map is current, and this week&#39;s bets come from its empty boxes</li>
 <li><input disabled="" type="checkbox"> The week&#39;s mix was checked by angle, ICP, format and net-new vs iteration</li>
 <li><input disabled="" type="checkbox"> This week&#39;s plan names one or two questions it will answer</li>
