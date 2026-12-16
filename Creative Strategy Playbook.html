@@ -4575,6 +4575,10 @@ section{background:#fff;border:1px solid var(--line);border-radius:12px;padding:
 <td>The ready-to-launch and in-production pipeline per client</td>
 </tr>
 <tr>
+<td>Pod Control Center (BAD)</td>
+<td>Win rates with win score, Mix Analysis and Creative Bank by variable, Winners &amp; ascension by tier, Gaps &amp; opportunities, new-lead % per ad. Rules: <a href="#incrementality-how-we-score-it-our-dashboard-rules">How we score it</a></td>
+</tr>
+<tr>
 <td>Account reports</td>
 <td>e.g. the ED hourly report (spend, leads, CPL, sales, CPA per ad), Hyros, Meta Ads Manager</td>
 </tr>
@@ -5143,7 +5147,98 @@ section{background:#fff;border:1px solid var(--line);border-radius:12px;padding:
 <td>Creator</td>
 </tr>
 </tbody></table></div>
-<p>End it with three lines: what&#39;s too concentrated, what&#39;s missing, and the one or two bets to make. Aim to fill the <strong>best</strong> empty boxes, not all of them.</p>
+<p>End it with three lines: what&#39;s too concentrated, what&#39;s missing, and the one or two bets to make. Aim to fill the <strong>best</strong> empty boxes, not all of them. <a href="#incrementality-6-the-gap-rule-what-counts-as-an-opportunity">The gap rule</a> below defines &quot;best.&quot;</p>
+<h2 id="incrementality-how-we-score-it-our-dashboard-rules">How we score it (our dashboard rules)</h2>
+<p>These are the rules behind our own Control Center dashboard (Dec 2026). They turn the ideas on this page into numbers anyone on the team gets the same way. Client names and results stay in the dashboard.</p>
+<h3 id="incrementality-1-two-kpis-per-client">1. Two KPIs per client</h3>
+<p>Every client gets two targets, and every ad is judged on both:</p>
+<ul>
+<li><strong>Marketing KPI:</strong> the first result we control, such as cost per qualified lead or cost per booked call.</li>
+<li><strong>Overall KPI:</strong> the business result, such as ROAS, cost per customer or cost per signed case.</li>
+</ul>
+<p>An ad can win on one and lose on the other. Report both win rates. Where the business result isn&#39;t tracked per ad, use the marketing KPI alone and say so.</p>
+<h3 id="incrementality-2-score-against-target">2. Score against target</h3>
+<p>One number for how anything did against the client&#39;s target:</p>
+<p><strong>Score</strong> = the result its spend bought, measured at the target price ÷ its spend</p>
+<ul>
+<li><strong>1.00x</strong> = exactly on target. <strong>1.30x</strong> = 30% better. <strong>0.80x</strong> = 20% worse.</li>
+<li>For a cost target: conversions × target cost ÷ spend. For a ROAS target: revenue ÷ target ROAS ÷ spend.</li>
+<li>Add up across every ad that uses an item (an angle, a format, a creator), weighted by spend.</li>
+<li><strong>Enough data</strong> = at least <strong>$1,500 spent and 3 conversions</strong>. Below that, show the score in grey and rank it after the rest.</li>
+</ul>
+<h3 id="incrementality-3-win-score-how-often-we-win-how-big">3. Win score: how often we win × how big</h3>
+<p><strong>Win score</strong> = win rate × average spend per winner</p>
+<p>It works out to <strong>total spend on winners ÷ ads tested</strong>: the winning dollars each test produces. A format that wins less often but makes big winners can beat one that wins often but small.</p>
+<p>Then weight it by new reach:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>New-lead % (see 4)</th>
+<th>Multiply the win score by</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>60% or more</td>
+<td><strong>1.2</strong> (fresh reach)</td>
+</tr>
+<tr>
+<td>40–60%</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td>Under 40%</td>
+<td><strong>0.8</strong> (mostly people already reached)</td>
+</tr>
+</tbody></table></div>
+<p>Leave it unadjusted when a group has fewer than 10 leads, or the client has no new-lead data.</p>
+<h3 id="incrementality-4-new-lead-our-stand-in-for-new-visitor">4. New-lead %: our stand-in for new visitor %</h3>
+<p>Denis uses new visitor %. None of our tools gives a true number for it per ad: Meta&#39;s new-versus-existing breakdown comes back unknown on lead campaigns, and our attribution tool has no unique-visitor count. So we use:</p>
+<p><strong>New-lead %</strong> = new leads ÷ all leads, per ad (from the attribution tool, last click)</p>
+<p>New leads read higher than new visitors would, so treat the 60% / 40% bands as a guide. Clients without this data are ranked on efficiency alone, and the report says so.</p>
+<h3 id="incrementality-5-our-winner-tiers">5. Our winner tiers</h3>
+<p>A winner has to stay within KPI first. The tiers sit on top of that, as spend reached <strong>while within KPI</strong>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Spend within KPI</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>$5K</td>
+</tr>
+<tr>
+<td>2</td>
+<td>$15K</td>
+</tr>
+<tr>
+<td>3</td>
+<td>$50K</td>
+</tr>
+<tr>
+<td>4</td>
+<td>$100K</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>Winner now</strong> = within KPI <strong>and</strong> spent in the last 7 days. Anything else is a <strong>past winner</strong>, shown with the date it last spent.</li>
+<li>Read ascension <strong>by launch month or launch week</strong> (the Monday the ads went live).</li>
+<li>A launch group under 60 days old is <strong>still climbing</strong>. Don&#39;t judge its ascension rate yet.</li>
+<li>Small accounts: scale the tiers down, as in the note above.</li>
+</ul>
+<h3 id="incrementality-6-the-gap-rule-what-counts-as-an-opportunity">6. The gap rule: what counts as an opportunity</h3>
+<p>Check every variable (angle, sub-angle, ICP, script structure, hook or headline, static theme, visual format, creator type, lead type). An item is an <strong>opportunity</strong> when it passes all four:</p>
+<ol>
+<li><strong>Efficient:</strong> score of <strong>0.80x or better</strong> (the 20% allowance).</li>
+<li><strong>Incremental:</strong> <strong>60%+ new leads</strong>, where the client has the data.</li>
+<li><strong>Proven:</strong> enough data, as in rule 2.</li>
+<li><strong>Not already the core:</strong> under <strong>40% of spend</strong>. Anything bigger is already carrying the account.</li>
+</ol>
+<p><strong>Rank them by spend × score</strong>, so the item already carrying the most volume at a good cost comes first. Put the top three per client at the top of the weekly gap report.</p>
+<p><strong>Also list the cuts:</strong> the biggest spend running below 0.80x.</p>
+<p>Read it over several windows (last 7, 14, 30 and 90 days, and all time). A real opportunity shows up in more than one.</p>
+<p><strong>Keep a creative bank beside it:</strong> for every item in the client&#39;s map, its spend, share of spend, score, new-lead %, win rate and best ad (2+ conversions, real spend), with a still and a link. Untried items sit at the bottom. That&#39;s where next week&#39;s bets come from.</p>
 <h2 id="incrementality-four-questions-denis-leaves-open">Four questions Denis leaves open</h2>
 <p>Our answers, not his.</p>
 <h3 id="incrementality-1-how-much-does-incrementality-count-against-efficiency">1. How much does incrementality count against efficiency?</h3>
